@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#0a5cff" />
+    <title>مسار — نموذج أولي</title>
+    <meta
+      name="claude:search"
+      content="نموذج أولي لمنصة داخلية لتجهيز تقنية المعلومات في المواقع الجديدة: إنشاء موقع، توليد احتياجات بقواعد مع شرح الحساب، مراجعة واعتماد الخطة، مهام تنفيذ وقبول، ثم اعتماد الجاهزية. فيه حسابات تجريبية لأدوار مختلفة وخط حالة يشبه خريطة المترو. يشبه أنظمة إدارة المشاريع وقوائم التحقق."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Figtree:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="demo">
+        <span class="dl"
+          >نموذج أولي للتجربة — كل البيانات صناعية، والأرقام والقواعد افتراضية حسب وثيقة BRD SREADY 001</span
+        ><span class="ds">نموذج تجريبي — بيانات صناعية</span>
+      </div>
+      <div class="top">
+        <a class="logo" href="#dash"
+          ><svg width="34" height="22" viewBox="0 0 34 22" aria-hidden="true">
+            <path
+              d="M3 18 H13 L21 6 H31"
+              fill="none"
+              stroke="#0a5cff"
+              stroke-width="5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <circle cx="3" cy="18" r="3" fill="#fff" stroke="#0a5cff" stroke-width="2" />
+            <circle cx="31" cy="6" r="3" fill="#fff" stroke="#00a05a" stroke-width="2" /></svg
+          >مسار</a
+        >
+        <nav id="nav"></nav>
+        <div class="who">
+          <button class="btn" id="themeBtn" aria-label="الوضع الليلي">☾</button>
+          <button class="btn" id="langBtn" aria-label="اللغة">EN</button>
+          <button class="btn pri" id="tourBtn">▶ جولة العرض</button>
+          <button class="btn bell" id="bellBtn" aria-label="الإشعارات">🔔<b id="bellN" hidden></b></button>
+          <select id="userSel" aria-label="الحساب الحالي"></select>
+        </div>
+      </div>
+    </header>
+
+    <main id="app"></main>
+    <div id="layer"></div>
+    <div id="tourHost"></div>
+    <script src="js/i18n.js"></script>
+    <script src="js/lang-en.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/rules.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/views.js"></script>
+    <script src="js/actions.js"></script>
+    <script src="js/tour.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
